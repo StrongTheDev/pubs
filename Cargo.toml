@@ -1,0 +1,13 @@
+[package]
+name = "pubs"
+version = "0.1.0"
+edition = "2024"
+description = "This crate simply adds pub for you on your struct or impl functions."
+license = "MIT OR Apache-2.0"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+quote = "1.0.40"
+syn = { version = "2", features = ["full"] }
